@@ -12,7 +12,7 @@ function draw(){
   $('cats').replaceChildren(...cats.map(c=>{const b=el('button',{type:'button',textContent:c,onclick:()=>{cat=c;draw()}});b.setAttribute('aria-pressed',c===cat);return b}));
   $('grid').replaceChildren(...shown.filter(i=>cat==='All'||i.category===cat).map(it=>{
     const q=cart.get(it.id)||0,gone=it.stock<1,tag=gone?'Sold out':it.stock<=3?`Only ${it.stock} left`:'';
-    const pic=el('div',{className:'pic'},el('img',{src:it.image||'images/ube-cake.jpg',alt:it.name,loading:'lazy'}));
+    const pic=el('div',{className:'pic'},el('img',{src:it.image||'images/hero.jpg',alt:it.name,loading:'lazy'}));
     if(tag)pic.append(el('span',{className:'tag',textContent:tag}));
     const a=el('article',{className:gone?'gone':''},pic,el('div',{className:'row'},el('h3',{textContent:it.name}),el('span',{className:'price',textContent:money(it.price)})),el('p',{className:'unit',textContent:it.unit||''}),el('p',{textContent:it.desc||''}));
     a.dataset.id=it.id;
@@ -41,7 +41,7 @@ fetch('menu.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.st
   if(s.notice){$('notice').textContent=s.notice;$('notice').hidden=false}
   const c=[];if(s.phone)c.push(el('a',{href:'tel:'+s.phone.replace(/[^\d+]/g,''),textContent:s.phone}));if(s.email){if(c.length)c.push(' · ');c.push(el('a',{href:'mailto:'+s.email,textContent:s.email}))}
   $('contact').append(...c);
-  const how=open()?[['Pick your treats','Tap Add to order on anything in stock.'],['Send your order','Text or email it to us with your pickup time.'],['Pick it up',s.pickup||'We will reply with the pickup place and how to pay.']]:[['Ordering opens soon','Have a look at the menu for now and check back.']];
+  const how=open()?[['Pick your dishes','Tap Add to order on anything in stock.'],['Send your order','Text or email it to us with your pickup time.'],['Pick it up',s.pickup||'We will reply with the pickup place and how to pay.']]:[['Ordering opens soon','Have a look at the menu for now and check back.']];
   $('how').append(...how.map(([a,b])=>el('li',{},el('b',{textContent:a}),b)));draw();
 }).catch(()=>{$('grid').replaceChildren(el('p',{textContent:'The menu did not load. Please refresh the page.'}))});
 }

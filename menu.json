@@ -7,17 +7,137 @@
     "pickup": ""
   },
   "items": [
-    {"id": "ube-cake", "name": "Ube cake", "desc": "Purple yam cake with ube buttercream and berries on top.", "unit": "8-inch cake", "price": 48, "stock": 4, "category": "Ube", "image": "images/ube-cake.jpg", "hidden": false},
-    {"id": "leche-flan", "name": "Leche flan", "desc": "Dense, silky egg custard under dark caramel.", "unit": "1 flan, serves 6", "price": 18, "stock": 8, "category": "Sweets", "image": "images/leche-flan.jpg", "hidden": false},
-    {"id": "ube-pandesal", "name": "Ube pandesal", "desc": "Soft rolls piped with ube halaya.", "unit": "6 rolls", "price": 14, "stock": 10, "category": "Ube", "image": "images/ube-pandesal.jpg", "hidden": false},
-    {"id": "bibingka", "name": "Bibingka", "desc": "Rice cake baked in banana leaf, topped with cheese and coconut.", "unit": "3 cakes", "price": 15, "stock": 8, "category": "Sweets", "image": "images/bibingka.jpg", "hidden": false},
-    {"id": "ube-ensaymada", "name": "Ube ensaymada", "desc": "Buttery brioche with a swirl of ube.", "unit": "4 pieces", "price": 16, "stock": 8, "category": "Ube", "image": "images/ube-ensaymada.jpg", "hidden": false},
-    {"id": "lumpia", "name": "Vegetable lumpia", "desc": "Crisp rolls packed with vegetables.", "unit": "12 rolls", "price": 16, "stock": 12, "category": "Savory", "image": "images/lumpia.jpg", "hidden": false},
-    {"id": "cassava-cupcakes", "name": "Cassava cupcakes", "desc": "Chewy cassava and coconut milk with a caramelized top.", "unit": "6 cupcakes", "price": 14, "stock": 10, "category": "Sweets", "image": "images/cassava-cupcakes.jpg", "hidden": false},
-    {"id": "ube-cake-slices", "name": "Ube cake slices", "desc": "Layers of ube sponge and cream, ready to share.", "unit": "2 slices", "price": 13, "stock": 6, "category": "Ube", "image": "images/ube-cake-slices.jpg", "hidden": false},
-    {"id": "pandesal", "name": "Pandesal", "desc": "The everyday Filipino roll. Best warm, with butter.", "unit": "12 rolls", "price": 9, "stock": 15, "category": "Breads", "image": "images/pandesal.jpg", "hidden": false},
-    {"id": "pichi-pichi", "name": "Pichi-pichi", "desc": "Steamed cassava, soft and sticky, rolled in cheese.", "unit": "12 pieces", "price": 13, "stock": 8, "category": "Sweets", "image": "images/pichi-pichi.jpg", "hidden": false},
-    {"id": "ube-macarons", "name": "Ube macarons", "desc": "Crisp almond shells with ube cream.", "unit": "6 macarons", "price": 17, "stock": 6, "category": "Ube", "image": "images/ube-macarons.jpg", "hidden": false},
-    {"id": "puto-bumbong", "name": "Puto bumbong", "desc": "Purple sticky rice with coconut and brown sugar.", "unit": "4 pieces", "price": 14, "stock": 6, "category": "Sweets", "image": "images/puto-bumbong.jpg", "hidden": false}
+    {
+      "id": "lumpia",
+      "name": "Lumpia Shanghai",
+      "desc": "Thin, crisp rolls of seasoned pork, with sweet chili sauce.",
+      "unit": "25 pieces",
+      "price": 22,
+      "stock": 12,
+      "category": "Starters",
+      "image": "images/lumpia.jpg",
+      "hidden": false
+    },
+    {
+      "id": "pancit-bihon",
+      "name": "Pancit bihon",
+      "desc": "Rice noodles tossed with chicken, carrots, cabbage and green beans.",
+      "unit": "Serves 4",
+      "price": 24,
+      "stock": 8,
+      "category": "Noodles and rice",
+      "image": "images/pancit-bihon.jpg",
+      "hidden": false
+    },
+    {
+      "id": "adobo",
+      "name": "Pork adobo",
+      "desc": "Pork and egg braised in soy, vinegar, garlic and bay leaf.",
+      "unit": "Serves 4",
+      "price": 28,
+      "stock": 8,
+      "category": "Mains",
+      "image": "images/adobo.jpg",
+      "hidden": false
+    },
+    {
+      "id": "lechon-kawali",
+      "name": "Lechon kawali",
+      "desc": "Pork belly boiled, then fried until the skin crackles.",
+      "unit": "Serves 4",
+      "price": 32,
+      "stock": 6,
+      "category": "Mains",
+      "image": "images/lechon-kawali.jpg",
+      "hidden": false
+    },
+    {
+      "id": "sisig",
+      "name": "Sizzling sisig",
+      "desc": "Chopped pork with onion, chili and calamansi, topped with egg.",
+      "unit": "Serves 3",
+      "price": 26,
+      "stock": 6,
+      "category": "Mains",
+      "image": "images/sisig.jpg",
+      "hidden": false
+    },
+    {
+      "id": "pork-bbq",
+      "name": "Pork barbecue",
+      "desc": "Skewers in a sweet, garlicky marinade, grilled over charcoal.",
+      "unit": "10 skewers",
+      "price": 30,
+      "stock": 8,
+      "category": "Starters",
+      "image": "images/pork-bbq.jpg",
+      "hidden": false
+    },
+    {
+      "id": "sinigang",
+      "name": "Sinigang",
+      "desc": "Sour tamarind soup with tomato and vegetables.",
+      "unit": "Serves 4",
+      "price": 26,
+      "stock": 6,
+      "category": "Soups and stews",
+      "image": "images/sinigang.jpg",
+      "hidden": false
+    },
+    {
+      "id": "kaldereta",
+      "name": "Beef kaldereta",
+      "desc": "Slow-cooked beef in a rich tomato sauce.",
+      "unit": "Serves 4",
+      "price": 34,
+      "stock": 6,
+      "category": "Soups and stews",
+      "image": "images/kaldereta.jpg",
+      "hidden": false
+    },
+    {
+      "id": "pancit-canton",
+      "name": "Pancit canton",
+      "desc": "Egg noodles stir-fried with vegetables and savory sauce.",
+      "unit": "Serves 4",
+      "price": 24,
+      "stock": 8,
+      "category": "Noodles and rice",
+      "image": "images/pancit-canton.jpg",
+      "hidden": false
+    },
+    {
+      "id": "bulalo",
+      "name": "Bulalo",
+      "desc": "Beef shank and bone marrow soup with corn and greens.",
+      "unit": "Serves 4",
+      "price": 38,
+      "stock": 4,
+      "category": "Soups and stews",
+      "image": "images/bulalo.jpg",
+      "hidden": false
+    },
+    {
+      "id": "garlic-rice",
+      "name": "Garlic fried rice",
+      "desc": "Sinangag: day-old rice fried with plenty of garlic.",
+      "unit": "Serves 4",
+      "price": 10,
+      "stock": 12,
+      "category": "Noodles and rice",
+      "image": "images/garlic-rice.jpg",
+      "hidden": false
+    },
+    {
+      "id": "leche-flan",
+      "name": "Leche flan",
+      "desc": "Dense, silky egg custard under dark caramel.",
+      "unit": "1 flan, serves 6",
+      "price": 18,
+      "stock": 8,
+      "category": "Dessert",
+      "image": "images/leche-flan.jpg",
+      "hidden": false
+    }
   ]
 }
