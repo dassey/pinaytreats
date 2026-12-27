@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self';font-src 'self';img-src 'self' blob: data:;connect-src 'self' https://api.github.com;form-action 'none';base-uri 'none'">
+<title>Pinay Treats: edit menu</title>
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header><span class="logo">Edit menu</span><a href="../">View site</a><button id="out" type="button" hidden>Sign out</button></header>
+<main>
+<form id="login" hidden>
+  <h2>Sign in</h2>
+  <p>Paste your site key. It stays in this browser and is only sent to GitHub.</p>
+  <label>Site key<input id="key" type="password" autocomplete="off" required></label>
+  <label class="chk"><input id="keep" type="checkbox" checked> Keep me signed in on this device</label>
+  <button class="btn">Sign in</button>
+  <details><summary>How to get a key</summary><ol>
+    <li>On GitHub, open Settings, Developer settings, Personal access tokens, Fine-grained tokens.</li>
+    <li>Choose Generate new token. Under Repository access, pick Only select repositories and choose <b>pinaytreats</b>.</li>
+    <li>Under Permissions, set <b>Contents</b> to Read and write. Leave the rest alone.</li>
+    <li>Generate it, copy it and paste it here.</li></ol></details>
+</form>
+<div id="edit" hidden>
+  <section class="set"><h2>Shop</h2>
+    <label class="chk"><input id="s-ordering" type="checkbox"> Take orders (needs a phone or email)</label>
+    <div class="cols"><label>Phone for texts<input id="s-phone" type="tel"></label><label>Email for orders<input id="s-email" type="email"></label></div>
+    <label>Notice on the front page<input id="s-notice"></label>
+    <label>Pickup details<input id="s-pickup"></label>
+  </section>
+  <section class="set"><div class="top"><h2>Items</h2><button id="new" type="button" class="btn">Add item</button></div><div id="items"></div></section>
+</div>
+</main>
+<div id="save" hidden><span id="msg" role="status"></span><button id="undo" type="button">Undo all</button><button id="go" type="button" class="btn">Save changes</button></div>
+<p id="err" role="alert"></p>
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "settings": {
+    "ordering": false,
+    "notice": "Opening soon. Menu and prices may change.",
+    "phone": "",
+    "email": "",
+    "pickup": ""
+  },
+  "items": [
+    {"id": "ube-cake", "name": "Ube cake", "desc": "Purple yam cake with ube buttercream and berries on top.", "unit": "8-inch cake", "price": 48, "stock": 4, "category": "Ube", "image": "images/ube-cake.jpg", "hidden": false},
+    {"id": "leche-flan", "name": "Leche flan", "desc": "Dense, silky egg custard under dark caramel.", "unit": "1 flan, serves 6", "price": 18, "stock": 8, "category": "Sweets", "image": "images/leche-flan.jpg", "hidden": false},
+    {"id": "ube-pandesal", "name": "Ube pandesal", "desc": "Soft rolls piped with ube halaya.", "unit": "6 rolls", "price": 14, "stock": 10, "category": "Ube", "image": "images/ube-pandesal.jpg", "hidden": false},
+    {"id": "bibingka", "name": "Bibingka", "desc": "Rice cake baked in banana leaf, topped with cheese and coconut.", "unit": "3 cakes", "price": 15, "stock": 8, "category": "Sweets", "image": "images/bibingka.jpg", "hidden": false},
+    {"id": "ube-ensaymada", "name": "Ube ensaymada", "desc": "Buttery brioche with a swirl of ube.", "unit": "4 pieces", "price": 16, "stock": 8, "category": "Ube", "image": "images/ube-ensaymada.jpg", "hidden": false},
+    {"id": "lumpia", "name": "Vegetable lumpia", "desc": "Crisp rolls packed with vegetables.", "unit": "12 rolls", "price": 16, "stock": 12, "category": "Savory", "image": "images/lumpia.jpg", "hidden": false},
+    {"id": "cassava-cupcakes", "name": "Cassava cupcakes", "desc": "Chewy cassava and coconut milk with a caramelized top.", "unit": "6 cupcakes", "price": 14, "stock": 10, "category": "Sweets", "image": "images/cassava-cupcakes.jpg", "hidden": false},
+    {"id": "ube-cake-slices", "name": "Ube cake slices", "desc": "Layers of ube sponge and cream, ready to share.", "unit": "2 slices", "price": 13, "stock": 6, "category": "Ube", "image": "images/ube-cake-slices.jpg", "hidden": false},
+    {"id": "pandesal", "name": "Pandesal", "desc": "The everyday Filipino roll. Best warm, with butter.", "unit": "12 rolls", "price": 9, "stock": 15, "category": "Breads", "image": "images/pandesal.jpg", "hidden": false},
+    {"id": "pichi-pichi", "name": "Pichi-pichi", "desc": "Steamed cassava, soft and sticky, rolled in cheese.", "unit": "12 pieces", "price": 13, "stock": 8, "category": "Sweets", "image": "images/pichi-pichi.jpg", "hidden": false},
+    {"id": "ube-macarons", "name": "Ube macarons", "desc": "Crisp almond shells with ube cream.", "unit": "6 macarons", "price": 17, "stock": 6, "category": "Ube", "image": "images/ube-macarons.jpg", "hidden": false},
+    {"id": "puto-bumbong", "name": "Puto bumbong", "desc": "Purple sticky rice with coconut and brown sugar.", "unit": "4 pieces", "price": 14, "stock": 6, "category": "Sweets", "image": "images/puto-bumbong.jpg", "hidden": false}
+  ]
+}
