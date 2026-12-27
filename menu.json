@@ -1,7 +1,7 @@
 {
   "settings": {
-    "ordering": false,
-    "notice": "Opening soon. Menu and prices may change.",
+    "ordering": true,
+    "notice": "We are testing the site. Orders are not being filled yet.",
     "phone": "999-666-7799",
     "email": "orders@pinaytreats.com",
     "pickup": ""
