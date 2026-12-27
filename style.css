@@ -63,4 +63,4 @@ input,textarea{display:block;width:100%;margin-top:4px;padding:11px;border:1.5px
 #send .alt{background:var(--pale)}
 @media(max-width:720px){.hero{grid-template-columns:1fr;min-height:0}.hero>img{height:46vh}.say{padding-bottom:36px}nav{gap:18px}nav .logo{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media(min-width:1700px){#grid{grid-template-columns:repeat(6,1fr)}h1{font-size:112px}.say p{font-size:26px}.say .btn{font-size:22px;padding:16px 34px}#notice{font-size:21px!important}nav{font-size:20px}.hero{min-height:min(86vh,1100px)}}
+@media(min-width:1700px){#grid{grid-template-columns:repeat(7,1fr)}h1{font-size:112px}.say p{font-size:26px}.say .btn{font-size:22px;padding:16px 34px}#notice{font-size:21px!important}nav{font-size:20px}.hero{min-height:min(86vh,1100px)}}
