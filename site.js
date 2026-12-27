@@ -41,7 +41,7 @@ fetch('menu.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.st
   if(s.notice){$('notice').textContent=s.notice;$('notice').hidden=false}
   const c=[];if(s.phone)c.push(el('a',{href:'tel:'+s.phone.replace(/[^\d+]/g,''),textContent:s.phone}));if(s.email){if(c.length)c.push(' · ');c.push(el('a',{href:'mailto:'+s.email,textContent:s.email}))}
   $('contact').append(...c);
-  const how=open()?[['Pick your dishes','Tap Add to order on anything in stock.'],['Send your order','Text or email it to us with your pickup time.'],['Pick it up',s.pickup||'We will reply with the pickup place and how to pay.']]:[['Ordering opens soon','Have a look at the menu for now and check back.']];
+  const how=open()?[['Pick your dishes','Tap Add to order on anything in stock.'],['Send your order',(s.phone&&s.email?'Text or email':s.phone?'Text':'Email')+' it to us with your pickup time.'],['Pick it up',s.pickup||'We will reply with the pickup place and how to pay.']]:[['Ordering opens soon','Have a look at the menu for now and check back.']];
   $('how').append(...how.map(([a,b])=>el('li',{},el('b',{textContent:a}),b)));draw();
 }).catch(()=>{$('grid').replaceChildren(el('p',{textContent:'The menu did not load. Please refresh the page.'}))});
 }

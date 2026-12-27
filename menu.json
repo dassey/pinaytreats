@@ -1,8 +1,8 @@
 {
   "settings": {
     "ordering": true,
-    "notice": "We are testing the site. Orders are not being filled yet.",
-    "phone": "999-666-7799",
+    "notice": "",
+    "phone": "",
     "email": "orders@pinaytreats.com",
     "pickup": ""
   },
